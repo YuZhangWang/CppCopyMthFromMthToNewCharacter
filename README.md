@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/23CopyMthFromMthToNewCharacter` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppCopyMthFromMthToNewCharacter`](https://github.com/YuZhangWang/CppCopyMthFromMthToNewCharacter) |
-| 配套博客 | [Copy Mth From Mth To New Character](https://yuzhang.wang/project-cpp-copy-mth-from-mth-to-new-character/) |
+| 配套博客 | [Copy Mth From Mth To New Character](https://yuzhang.wang/185-cpp-copy-mth-from-mth-to-new-character/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ void Copy(char* Str, int N, int M)
 
 ## 相关文章
 
-- 博客文章：[Copy Mth From Mth To New Character](https://yuzhang.wang/project-cpp-copy-mth-from-mth-to-new-character/)
+- 博客文章：[Copy Mth From Mth To New Character](https://yuzhang.wang/185-cpp-copy-mth-from-mth-to-new-character/)
 - GitHub 仓库：[CppCopyMthFromMthToNewCharacter](https://github.com/YuZhangWang/CppCopyMthFromMthToNewCharacter)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
